@@ -8,3 +8,7 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# HW3 datasets
+/hw3/clustering-data/
+/hw3/clustering-data.zip
